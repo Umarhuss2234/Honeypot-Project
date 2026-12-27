@@ -1,0 +1,11 @@
+# Never commit keys, credentials or raw captured data.
+*.pem
+*.key
+.env
+.env.*
+data/
+logs/
+*.log
+*.pcap
+*.pcapng
+*.bak
